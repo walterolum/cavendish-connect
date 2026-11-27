@@ -117,7 +117,6 @@ Run at the repo root with npm workspaces:
 | `npm run migrate` | Run Prisma migrations (`migrate dev`) |
 | `npm run seed` | Seed roles, demo users, categories, amenities, settings |
 | `npm run studio` | Open Prisma Studio against the database |
-
 Backend workspace (`npm run <script> --workspace backend`): `dev`, `build`, `start` (`node dist/app.js`), `prisma:generate`, `prisma:migrate`, `prisma:migrate:prod` (`migrate deploy`), `prisma:seed`, `prisma:studio`, `test`.
 
 ## Documentation
